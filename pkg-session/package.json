@@ -1,0 +1,17 @@
+{
+  "name": "account-wasm",
+  "type": "module",
+  "version": "0.1.0",
+  "files": [
+    "session_wasm_bg.wasm",
+    "session_wasm.js",
+    "session_wasm_bg.js",
+    "session_wasm.d.ts"
+  ],
+  "main": "session_wasm.js",
+  "types": "session_wasm.d.ts",
+  "sideEffects": [
+    "./session_wasm.js",
+    "./snippets/*"
+  ]
+}
